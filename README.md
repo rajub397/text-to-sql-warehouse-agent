@@ -70,13 +70,8 @@ text-to-sql-warehouse-agent/
 ## Quick Start & Usage
 
 ```bash
-# Install dependencies
 pip install -r requirements.txt
-
-# 1. Build the local SQLite Star Schema database
 python src/warehouse_setup.py
-
-# 2. Run the Text-to-SQL agent
 python src/agent.py
 ```
 
@@ -84,7 +79,6 @@ python src/agent.py
 
 ```bash
 pytest -v
-# Verified output: 2 passed in 0.46s
 ```
 
 ## Tech Stack
